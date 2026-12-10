@@ -472,6 +472,15 @@
             scroll-margin-top: 90px;
         }
 
+        .cred-head { text-align: center; margin-bottom: 18px; }
+        .cred-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+        .cred-card { background: #F6F0E6; border-radius: 12px; padding: 18px 18px 16px 18px; }
+        .cred-label { font-size: 0.8rem; color: var(--secondary-calm); margin-bottom: 6px; }
+        .cred-title { font-family: 'Lora', serif; font-size: 1.05rem; line-height: 1.4; margin: 0 0 8px 0; }
+        .cred-text { font-size: 0.88rem; line-height: 1.5; margin: 0 0 12px 0; }
+        .cred-link { font-size: 0.85rem; }
+        .cred-link a { color: var(--secondary-calm); text-decoration: none; border-bottom: 1px solid var(--secondary-calm); }
+
         .reviews-head { text-align: center; margin-bottom: 18px; }
         .reviews-rating { font-size: 0.9rem; color: var(--secondary-calm); margin-top: 4px; }
         .reviews-rating .stars { letter-spacing: 2px; color: var(--primary-cozy); margin-right: 6px; }
@@ -553,6 +562,26 @@
             </ul>
         </div>
 
+    </div>
+
+    <div class="card-panel" id="szakmai-hatter">
+        <div class="cred-head">
+            <h3 style="font-size: 1.4rem; margin-bottom: 0;">Szakmai hátterem</h3>
+        </div>
+        <div class="cred-grid">
+            <div class="cred-card">
+                <div class="cred-label">Iskolám</div>
+                <p class="cred-title">ICD ICBP Budapest</p>
+                <p class="cred-text">Integratív szomato-pszichoterápiás képzés, 2019–2023</p>
+                <div class="cred-link"><a href="https://cir-icbp.com/hu/budapest/" target="_blank" rel="noopener">Az iskola oldala</a></div>
+            </div>
+            <div class="cred-card">
+                <div class="cred-label">Az iskola szakmai háttere</div>
+                <p class="cred-title">Magyar Szomato-pszichoterápiás Intézet</p>
+                <p class="cred-text">Az iskola tagja; európai akkreditációk: EABP, EUROTAS</p>
+                <div class="cred-link"><a href="https://hibp.hu/" target="_blank" rel="noopener">hibp.hu</a></div>
+            </div>
+        </div>
     </div>
 
     <div class="card-panel" id="hogyan-dolgozom">
